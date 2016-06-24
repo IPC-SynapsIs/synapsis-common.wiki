@@ -1,2 +1,2 @@
-[[Object model template]]
+[[Object model template]]  
 [[Spring boot]]
