@@ -13,6 +13,6 @@ Resource business domain etc.
 * $extendCtxAttribute2 : type
 * $extendCtxAttribute3 : type
 
-### Providing microservice
+### Resource providing microservice
 
-### Consuming microservices
+### Resource consuming microservices
