@@ -1,34 +1,34 @@
 ### Coach
 Olivier MITON  
-<olivier.miton@capgemini.com>
+<olivier.miton@capgemini.com>  
 <https://github.com/omiton>
 
 ### Leader
 Thierry CATRAIN  
-<thierry.catrain@capgemini.com>
+<thierry.catrain@capgemini.com>  
 <https://github.com/tcatrain>
 
 ### Dev team :
 Ilyass TOGUI  
-<ilyass.togui@capgemini.com>
+<ilyass.togui@capgemini.com>  
 <https://github.com/ito-gui>
 
 André IKOUNGA  
-<andre.ikounga@capgemini.com>
+<andre.ikounga@capgemini.com>  
 <https://github.com/AndreMarvell>
 
 René HABIB  
-<rene.habib@capgemini.com>
+<rene.habib@capgemini.com>  
 
 Mehdi ALAOUI  
-<medhi.alaoui@gmail.com>
+<medhi.alaoui@gmail.com>  
 <https://github.com/BlitzFis>
 
 Ambroise THOMINE  
-<ambroise.thomine@capgemini.com>
+<ambroise.thomine@capgemini.com>  
 
 Mohamed BASRI  
-<mohamed.basri@capgemini.fr>
+<mohamed.basri@capgemini.fr>  
 <https://github.com/basrimed>
 
 Ghislain NGONPA NGANGUEN  
