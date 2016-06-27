@@ -1,6 +1,4 @@
-### Muse
 [[https://github.com/IPC-SynapsIs/synapsis-common/blob/master/wiki/img/Synapse-small.jpg|Synapse]]
-Synapse
 
 ### Coach
 Olivier MITON  
