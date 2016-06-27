@@ -1,4 +1,4 @@
-[[https://github.com/IPC-SynapsIs/synapsis-common/blob/master/wiki/img/Synapse-small.jpg|Synapse]]
+[[https://github.com/IPC-SynapsIs/synapsis-common/blob/master/wiki/img/Synapse.jpg|Synapse]]
 
 ### Coach
 Olivier MITON  
