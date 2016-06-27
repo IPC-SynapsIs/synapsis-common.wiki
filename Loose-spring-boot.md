@@ -42,3 +42,9 @@ In order to scan an external package, or sibling package add an annotation `@Com
 	        }
     }
 ```
+
+## Configuring Swagger with spring boot
+
+```java
+//TODO @mbasri
+```
