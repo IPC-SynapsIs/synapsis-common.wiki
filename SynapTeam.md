@@ -1,3 +1,4 @@
+### Synapse our mascot
 [[https://github.com/IPC-SynapsIs/synapsis-common/blob/master/wiki/img/Synapse.jpg|Synapse]]
 
 ### Coach
