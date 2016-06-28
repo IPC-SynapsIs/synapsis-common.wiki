@@ -27,4 +27,4 @@ This layout is built upon the applicative layer we intend to use, and may evolve
 
 ## Interactions between layers
 
-
+![Layers](https://github.com/IPC-SynapsIs/synapsis-common/blob/master/wiki/img/Layers.png)
