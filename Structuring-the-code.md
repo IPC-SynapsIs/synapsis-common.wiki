@@ -28,7 +28,7 @@ This layout is built upon the applicative layer we intend to use, and may evolve
 ## Interactions between layers
 
 Each package listed above represents a layer. A microservice must be a single project, a single gradle module.
-Each layer knows **only its subsequent layer** and only the subsequent layer, which states the following rules :
+**Each layer knows only its subsequent layer** and only the subsequent layer, which states the following rules :
 * A class in the layer can only use class from the subsequent layer, multiple if needed, and method from it own class. Exception made for :
     * The beans which are transverse
     * The util classes which are transverse
