@@ -41,14 +41,14 @@ Each layer knows **only its subsequent layer** and only the subsequent layer, wh
 ### Resource layer
 * Handle the rest request
 * Validate the input data format
-* Dispatch to [[service layer|#service-layer]]
+* Dispatch to [[service layer|https://github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#service-layer]]
 * Handle functional or technical error and provide a transfer error (http)
 
 ### Service layer
 * Contains the business code
 * Transform the provided datas according to business rules
 * Raises functional error
-* Consumes [[proxy layer|#proxy-layer]]
+* Consumes [[proxy layer|https://github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#proxy-layer]]
 * Return consumer ready datas
 
 ### Proxy layer
