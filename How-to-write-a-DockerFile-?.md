@@ -1,11 +1,11 @@
 Dockerfile is a single file with instruction.
 The instructions is:
-* **FROM** : set the image with which you will start
+* **FROM** : Set the image with which you will start
 * **MAINTAINER** : Author information
 * **RUN** : Starts a command
-* **ADD** :permet de copier un fichier depuis la machine hôte ou depuis une URL
+* **ADD** : To copy a file from the host or from a URL
 * **EXPOSE** : For to open a port
-* **CMD** : default command after starting the container
+* **CMD** : Default command after starting the container
 
 ###Example of Dockerfile :
 ```
@@ -29,4 +29,4 @@ WORKDIR /app
 
 ### How to use this Dockerfile ? :
 1. The firt step, we need create an image docker with this file, for this on you can execute this command ``` docker build -t image-name -f path/to/Dockerfile . ```
-2. Now you can work with this image, ``` ```
+2. Now you can work with this image, ``` docker run -d -p 8080:8080 synapsis/cv bash```, i use a flag -d to start in the background, and i use -p 8080:8080 for mapping port between host machine and image docker
