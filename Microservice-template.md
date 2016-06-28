@@ -4,6 +4,7 @@ This layout is built upon the applicative layer we intend to use, and may evolve
 
 ## Microservice tree
 
+```
     Dockerfile
     src
     |___main
@@ -22,3 +23,8 @@ This layout is built upon the applicative layer we intend to use, and may evolve
     |___test
         |___resources
         |___java
+```
+
+## Interactions between layers
+
+
