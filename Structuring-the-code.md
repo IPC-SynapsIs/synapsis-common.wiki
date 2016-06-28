@@ -36,26 +36,38 @@ Each layer knows **only its subsequent layer** and only the subsequent layer, wh
 * Layers can't be bypassed
 * Each layer have a defined purpose
 
-![Layers](https://github.com/IPC-SynapsIs/synapsis-common/blob/master/wiki/img/Layers.png)
+![Layers](//github.com/IPC-SynapsIs/synapsis-common/blob/master/wiki/img/Layers.png)
 
 ### Resource layer
 * Handle the rest request
 * Validate the input data format
-* Dispatch to [[service layer|https://github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#service-layer]]
+* Dispatch to [[service layer|//github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#service-layer]]
 * Handle functional or technical error and provide a transfer error (http)
+* Returns consumer ready datas
 
 ### Service layer
 * Contains the business code
 * Transform the provided datas according to business rules
 * Raises functional error
-* Consumes [[proxy layer|https://github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#proxy-layer]]
-* Return consumer ready datas
+* Consumes [[proxy layer|//github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#proxy-layer]]
+* Returns consumer ready datas
 
 ### Proxy layer
 * Contains the data providing code
 * Transform the provided datas to match the persistency or interfaces format
-* Determine whether to call the [[dao layer|https://github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#dao-layer]] or an other system
+* Determine whether to call the [[dao layer|//github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#dao-layer]] or an [[other system|//github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#dao-layer]]
 * Raises technical error
-* Return business ready datas
+* Returns business ready datas
 
 ### Dao Layer
+* Contains the persistency code
+* Controls and ensures data integrity
+* Retrieve datas from the [[persistency layer|//github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#dao-layer]]
+* Returns raw datas
+
+### Persistency layer
+* Stores the datas for futur usage
+* Do not contains any custom code, generally software or filesystem
+
+### Other system
+* Any other microservice or external service provider
