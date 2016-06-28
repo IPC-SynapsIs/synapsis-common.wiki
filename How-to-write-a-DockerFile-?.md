@@ -1,0 +1,26 @@
+Dockerfile is a single file with instruction.
+The instructions is:
+* **FROM** : set the image with which you will start
+* **MAINTAINER** : Author information
+* **RUN** : Starts a command
+* **ADD** :permet de copier un fichier depuis la machine hôte ou depuis une URL
+* **EXPOSE** : For to open a port
+* **CMD** : default command after starting the container
+
+Exemple of Dockerfile :
+```
+FROM java:8
+ADD build/libs/synapsis-cv*.jar /app/synapsis-cv.jar
+ADD src/main/resources/docker/run.sh /app/
+RUN chmod +x /app/synapsis-cv.jar
+RUN chmod +x /app/run.sh
+EXPOSE 8080
+ENTRYPOINT ["bash","run.sh"]
+WORKDIR /app
+```
+
+* **FROM java:8** : I start with an image that contains, for another image check this site : https://hub.docker.com/
+* **ADD build/libs/synapsis-cv*.jar /app/synapsis-cv.jar** : Send my jar to Docker image
+* **ADD src/main/resources/docker/run.sh /app/** : Send this script for start my application, in this file you can find ``` java -jar synapsis-cv.jar ```
+* **RUN chmod +x []**: simple command linux
+* q
