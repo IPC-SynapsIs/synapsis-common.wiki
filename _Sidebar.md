@@ -1,6 +1,6 @@
 * [[Home]]  
     * [[Development standards]]  
-        * [[Code structure]]  
+        * [[Structuring the code]]  
         * [[Object model template]]  
     * [[Architecture principles]]  
     * [[Solution principles]]  
