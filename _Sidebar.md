@@ -1,6 +1,6 @@
 * [[Home]]  
     * [[Development standards]]  
-        * [[Microservice template]]  
+        * [[Code structure]]  
         * [[Object model template]]  
     * [[Architecture principles]]  
     * [[Solution principles]]  
