@@ -19,7 +19,7 @@ ENTRYPOINT ["bash","run.sh"]
 WORKDIR /app
 ```
 
-* **FROM java:8** : I start with an image that contains, for another image check this site : https://hub.docker.com/
+* **FROM java:8** : I start with an image that contains java 8, for another image check this site : https://hub.docker.com/
 * **ADD build/libs/synapsis-cv*.jar /app/synapsis-cv.jar** : Send my jar to Docker image
 * **ADD src/main/resources/docker/run.sh /app/** : Send this script for start my application, in this file you can find ``` java -jar synapsis-cv.jar ```
 * **RUN chmod +x []**: simple command linux
