@@ -2,5 +2,5 @@
 Here are introduced the development standards we pledge to respect throughout our SynapsIs life
 
 ## Templates
-[[Code structure]]  
+[[Structuring the code]]  
 [[Object model template]]  
