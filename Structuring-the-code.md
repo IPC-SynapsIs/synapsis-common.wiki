@@ -8,7 +8,7 @@ This layout is built upon the applicative layer we intend to use, and may evolve
     src
     |___main
     |   |___resources
-    |       |___Dockerfile
+    |   |   |___Dockerfile
     |   |___java
     |       |___org
     |           |___ipc
