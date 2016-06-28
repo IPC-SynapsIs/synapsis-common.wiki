@@ -28,5 +28,5 @@ WORKDIR /app
 * **WORKDIR /app** : Configure default workdir
 
 ### How to use this Dockerfile ? :
-1. The firt step, we need create an image docker with this file, for this on you can execute this command ``` docker build -t image-name -f path/to/Dockerfile . ```
-2. Now you can work with this image, ``` docker run -d -p 8080:8080 synapsis/cv bash```, i use a flag -d to start in the background, and i use -p 8080:8080 for mapping port between host machine and image docker
+1. The firt step, we need create an image docker with this file,you can execute this command ``` docker build -t image-name -f path/to/Dockerfile . ```
+2. Now you can work with this image, ``` docker run -d -p 8080:8080 synapsis/cv bash```, i use a flag -d to start container in the background, and i use -p 8080:8080 for mapping port between host machine and image docker
