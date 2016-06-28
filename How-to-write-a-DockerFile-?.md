@@ -23,4 +23,6 @@ WORKDIR /app
 * **ADD build/libs/synapsis-cv*.jar /app/synapsis-cv.jar** : Send my jar to Docker image
 * **ADD src/main/resources/docker/run.sh /app/** : Send this script for start my application, in this file you can find ``` java -jar synapsis-cv.jar ```
 * **RUN chmod +x []**: simple command linux
-* q
+* **EXPOSE 8080** : My application is running on port 8080, i open this port
+* **ENTRYPOINT ["bash","run.sh"]** : This is a default command starting the container 
+* **WORKDIR /app** : Configure default workdir
