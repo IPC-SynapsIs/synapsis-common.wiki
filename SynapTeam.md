@@ -24,7 +24,7 @@ René HABIB
 <rene.habib@capgemini.com>  
 
 Mehdi ALAOUI  
-<medhi.alaoui@gmail.com>  
+<medhi.alaoui@capgemini.com>  
 <https://github.com/BlitzFis>
 
 Ambroise THOMINE  
