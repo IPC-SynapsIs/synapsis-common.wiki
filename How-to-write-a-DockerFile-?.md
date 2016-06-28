@@ -7,7 +7,7 @@ The instructions is:
 * **EXPOSE** : For to open a port
 * **CMD** : default command after starting the container
 
-Exemple of Dockerfile :
+Example of Dockerfile :
 ```
 FROM java:8
 ADD build/libs/synapsis-cv*.jar /app/synapsis-cv.jar
@@ -26,3 +26,5 @@ WORKDIR /app
 * **EXPOSE 8080** : My application is running on port 8080, i open this port
 * **ENTRYPOINT ["bash","run.sh"]** : This is a default command starting the container 
 * **WORKDIR /app** : Configure default workdir
+
+### How to use this Dockerfile ? :
