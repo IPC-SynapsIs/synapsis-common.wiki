@@ -7,7 +7,7 @@ The instructions is:
 * **EXPOSE** : For to open a port
 * **CMD** : default command after starting the container
 
-Example of Dockerfile :
+###Example of Dockerfile :
 ```
 FROM java:8
 ADD build/libs/synapsis-cv*.jar /app/synapsis-cv.jar
@@ -28,3 +28,5 @@ WORKDIR /app
 * **WORKDIR /app** : Configure default workdir
 
 ### How to use this Dockerfile ? :
+1. The firt step, we need create an image docker with this file, for this on you can execute this command ``` docker build -t image-name -f path/to/Dockerfile . ```
+2. Now you can work with this image, ``` ```
