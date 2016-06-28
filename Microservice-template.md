@@ -52,3 +52,10 @@ Each layer knows **only its subsequent layer** and only the subsequent layer, wh
 * Return consumer ready datas
 
 ### Proxy layer
+* Contains the data providing code
+* Transform the provided datas to match the persistency or interfaces format
+* Determine whether to call the [[dao layer|https://github.com/IPC-SynapsIs/synapsis-common/wiki/Microservice-template#dao-layer]] or an other system
+* Raises technical error
+* Return business ready datas
+
+### Dao Layer
