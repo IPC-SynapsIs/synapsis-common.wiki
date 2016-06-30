@@ -1,5 +1,5 @@
 * [[Home]]  
-    * [[Development standards]]  
+    * [[Project's standards]]  
         * [[Structuring the code]]  
         * [[Object model template]]  
     * [[Architecture principles]]  
