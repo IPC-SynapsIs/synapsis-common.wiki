@@ -25,6 +25,27 @@ This layout is built upon the applicative layer we intend to use, and may evolve
         |___java
 ```
 
+## Ressources files
+
+Each microservice must contains its own gradle build files and its own Dockerfile.
+These two softwares are described more deeply in proper specific pages.
+
+### Gradle build file
+
+Gradle must always be used through Gradle Wrapper in order to ensure using the same version on each developer environment.
+In consequence, at the root of the microservice's repository each microservice must include these files :
+
+```java
+    /** Contains the different build targets and instruction **/
+    build.gradle
+    /** Contains the global variables used in the gradle build files **/
+    settings.gradle
+    /** Gradle Wrapper unix script **/
+    gradlew
+    /** Gradle Wrapper windows script **/
+    gradlew.bat
+```
+    
 ## Interactions between layers
 
 Each package listed above represents a layer. A microservice must be a single project, a single gradle module.
