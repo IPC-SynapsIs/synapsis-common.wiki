@@ -7,10 +7,10 @@ This layout is built upon the applicative layer we intend to use, and may evolve
 ## Microservice tree
 
 ```
-    Dockerfile
     src
     |___main
     |   |___resources
+    |       |___docker
     |   |___java
     |       |___org
     |           |___ipc
@@ -27,7 +27,7 @@ This layout is built upon the applicative layer we intend to use, and may evolve
         |___java
 ```
 
-## Ressources files
+## Common files
 
 Each microservice must contains its own gradle build files and its own Dockerfile.
 These two softwares are described more deeply in proper specific pages.
@@ -47,6 +47,11 @@ In consequence, at the root of the microservice's repository each microservice m
     /** Gradle Wrapper windows script **/
     gradlew.bat
 ```
+
+### Docker container file
+
+Docker will be used to deploy microservices on each environment. A Dockerfile, describing the content of the Docker container, must be placed in docker folder, nested in the main/resources folder.
+The Docker container must be built in the gradle package target.
 
 ***
     
