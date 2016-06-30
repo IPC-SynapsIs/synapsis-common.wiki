@@ -2,6 +2,8 @@
 Each and every microservice, in a given technology must respect the following layout.  
 This layout is built upon the applicative layer we intend to use, and may evolve considering the needs.
 
+***
+
 ## Microservice tree
 
 ```
@@ -45,6 +47,8 @@ In consequence, at the root of the microservice's repository each microservice m
     /** Gradle Wrapper windows script **/
     gradlew.bat
 ```
+
+***
     
 ## Interactions between layers
 
