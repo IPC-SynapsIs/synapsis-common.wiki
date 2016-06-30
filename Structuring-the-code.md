@@ -29,7 +29,7 @@ This layout is built upon the applicative layer we intend to use, and may evolve
 
 ## Common files
 
-Each microservice must contains its own gradle build files and its own Dockerfile.
+Each microservice must contains its own [[gradle|Gradle build file]] build files and its own docker files.
 These two softwares are described more deeply in proper specific pages.
 
 ### Gradle build file
