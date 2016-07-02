@@ -1,4 +1,1 @@
-# Resources
-
-
-* [[Curriculum Vitae]]
+* # [[Resources]]
