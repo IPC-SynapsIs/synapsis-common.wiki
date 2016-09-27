@@ -8,11 +8,15 @@ For use the external config you need init only two properties :
 * ***spring.application.name:*** name of the application on application.yml
 * ***spring.cloud.config.uri:*** url configuration server on bootstrap.yml
 
+![Layers](https://github.com/IPC-SynapsIs/synapsis-common/blob/master/wiki/img/properties.PNG)
+
 
 On https://github.com/IPC-SynapsIs/synapsis-properties/synapsis-cv you find several files:
 * ***synapsis-cv.yml*** : is always charged
 * ***synapsis-cv-dev.yml*** : is charged if dev profile is actived
 * ***synapsis-cv-prod.yml*** : is charged if prod profile is actived
+
+![Layers](https://github.com/IPC-SynapsIs/synapsis-common/blob/master/wiki/img/confProjet.png)
 
 you can add multiple profiles on the following syntax : ***[Application name]-[profile name].yml***
 
