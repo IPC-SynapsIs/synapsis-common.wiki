@@ -23,7 +23,12 @@ http://52.57.58.222:8888/synapsis-cv/prod
 
 if you visit http://52.57.58.222:8888/synapsis-cv/trololo, you see only synapsis-cv.yml properties, trololo profile do not exist 
 
+#Start with a profile x
+For this you need change the properties ***spring.profiles.active***
 
+* java -jar -Dspring.profiles.active=prod synapsis-cv.jar
+
+if you start your application without specied ***spring.profiles.active***, the default value is "deffault"
 
 
 
