@@ -28,7 +28,7 @@ Mehdi ALAOUI
 <https://github.com/BlitzFis>
 
 Ambroise THOMINE  
-<ambroise.thomine@capgemini.com>  
+<ambthomine@gmail.com>  
 
 Mohamed BASRI  
 <mohamed.basri@capgemini.com>  
