@@ -32,7 +32,7 @@ Ambroise THOMINE
 
 Mohamed BASRI  
 <mohamed.basri@capgemini.com>  
-<https://github.com/basrimed>
+<https://github.com/mbasri>
 
 Ghislain NGONPA NGANGUEN  
 <ghislain.ngonpa-nganguen@capgemini.com>
